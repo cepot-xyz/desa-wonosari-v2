@@ -155,15 +155,7 @@
             </div>
         </section>
 
-        <section class="section" style="background: var(--color-gray-900); color: var(--color-white); overflow: hidden; position: relative; text-align: center;">
-            <div class="container" style="position: relative; z-index: 1; max-width: 700px;">
-                <h2 style="color: var(--color-white); font-size: 2.5rem; margin-bottom: var(--spacing-md);">Sampaikan Aspirasi Anda</h2>
-                <p style="opacity: 0.8; margin-bottom: var(--spacing-lg); font-size: 1.125rem;">
-                    Kami senantiasa mendengarkan setiap masukan dari warga demi pembangunan Desa Wonosari yang lebih baik.
-                </p>
-                <a href="https://wa.me/628123456789" class="btn btn-primary" style="padding: 1rem 2rem;">Hubungi Kami Via WhatsApp <i class="bi bi-whatsapp"></i></a>
-            </div>
-        </section>
+
     </main>
 
     <?php include 'components/footer.php'; ?>
